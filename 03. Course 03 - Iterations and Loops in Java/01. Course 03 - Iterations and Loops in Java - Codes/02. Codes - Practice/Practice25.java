@@ -8,7 +8,7 @@ public class Practice25 {
                 
                 // Add a condition and control statement to skip the rest of the loop when i = j.
                 if(i == j){
-                    continue;
+                    break;
                 }
 
                 System.out.print(i + "" + j + " ");
